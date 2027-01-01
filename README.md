@@ -2,6 +2,9 @@
 
 A local, deterministic test harness for AI agent systems.
 
+> **No longer maintained.** This repository is archived and gets no fixes or security updates. The last version,
+> 0.10.1, is still on npm.
+
 An AI agent system is software in which one or more language-model-driven agents choose steps, call tools, or hand work
 to other agents. Orchescope records or scans the same work before and after a change, then reports an evidence-backed
 verdict: `improved`, `unchanged`, `regressed`, `mixed`, or `insufficient_evidence`.
